@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shanyang-python"
+version = "0.1.0"
+description = "台灣長鬃山羊 Python 版：台灣門牌正規化、TWD97 與輕量空間運算，不依賴 PostgreSQL"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "kanazawa bunko & Grok Bot (RustBoy)" }]
+keywords = ["taiwan", "address", "twd97", "wgs84", "geohash"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent",
+  "Natural Language :: Chinese (Traditional)",
+]
+
+[tool.setuptools.packages.find]
+include = ["shanyang*"]
